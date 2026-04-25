@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Vihan's Fine Dine Restaurant — Luxury Dining, Meerut</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+
+</head>
+<script src="script.js" defer></script>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-logo">Vihan's</div>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/919368962684?text=Hello%20Vihan's%20Fine%20Dine%2C%20I%20would%20like%20to%20place%20an%20order." class="float-wa" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <div class="float-wa-tooltip">Order on WhatsApp</div>
+  <svg width="26" height="26" viewBox="0 0 32 32" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M16 1C7.715 1 1 7.715 1 16c0 2.695.7 5.225 1.925 7.42L1 31l7.8-2.045A14.94 14.94 0 0016 31c8.285 0 15-6.715 15-15S24.285 1 16 1zm0 27.4a12.34 12.34 0 01-6.29-1.725l-.45-.27-4.63 1.215 1.235-4.515-.295-.465A12.36 12.36 0 013.6 16C3.6 9.15 9.15 3.6 16 3.6S28.4 9.15 28.4 16 22.85 28.4 16 28.4zm6.77-9.245c-.37-.185-2.185-1.08-2.525-1.2-.34-.125-.585-.185-.83.185-.245.37-.955 1.2-1.17 1.445-.215.245-.43.275-.8.09-.37-.185-1.565-.575-2.98-1.84-1.1-.98-1.845-2.19-2.06-2.56-.215-.37-.023-.57.16-.755.165-.165.37-.43.555-.645.185-.215.245-.37.37-.615.125-.245.062-.46-.03-.645-.09-.185-.83-2-1.14-2.74-.3-.72-.605-.62-.83-.63l-.705-.012a1.36 1.36 0 00-.985.46c-.34.37-1.29 1.26-1.29 3.07s1.32 3.56 1.505 3.805c.185.245 2.6 3.97 6.3 5.565.88.38 1.565.605 2.1.775.88.28 1.68.24 2.315.145.705-.105 2.185-.895 2.495-1.76.31-.865.31-1.61.215-1.76-.09-.155-.34-.245-.71-.43z"/></svg>
+</a>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">
+    Vihan's
+    <span>Fine Dine Restaurant</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="https://wa.me/919368962684" target="_blank">Order Now</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="toggleMenu()">About</a>
+  <a href="#menu" onclick="toggleMenu()">Menu</a>
+  <a href="#gallery" onclick="toggleMenu()">Gallery</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+  <a href="https://wa.me/919368962684" target="_blank" onclick="toggleMenu()">Order Now</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-noise"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Now Open in Meerut</div>
+    <h1 class="hero-title">
+      Vihan's<br><em>Fine Dine</em>
+    </h1>
+    <div class="hero-divider"></div>
+    <p class="hero-tagline">Luxury Dining Experience at Budget Prices</p>
+    <div class="hero-cta">
+      <a href="#menu" class="btn-primary"><span>View Our Menu</span></a>
+      <a href="https://wa.me/919368962684?text=Hello%20Vihan's%20Fine%20Dine%2C%20I'd%20like%20to%20order." target="_blank" class="btn-secondary"><span>Order on WhatsApp</span></a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <p>Scroll</p>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<div class="gold-divider"></div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-image-wrap reveal-left">
+      <img class="about-img" src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80" alt="Vihan's Restaurant Interior" loading="lazy" />
+      <div class="about-badge">
+        <strong>5★</strong>
+        <span>Rated Experience</span>
+      </div>
+    </div>
+    <div class="about-text reveal-right">
+      <div class="section-label">Our Story</div>
+      <h2 class="section-title">Where Every Meal<br>Becomes a <em>Memory</em></h2>
+      <p>At Vihan's Fine Dine, we believe that extraordinary food shouldn't come with an extraordinary bill. Nestled in the heart of Modipuram, Meerut, we craft every dish with premium ingredients and passion — bringing you a world-class dining experience that fits every budget.</p>
+      <div class="about-features">
+        <div class="feature-card">
+          <div class="feature-icon">🍽️</div>
+          <h4>Premium Ambiance</h4>
+          <p>Curated décor for a luxury dining atmosphere.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">👨‍🍳</div>
+          <h4>Expert Chefs</h4>
+          <p>Seasoned chefs crafting every plate with care.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💑</div>
+          <h4>Romantic Corner</h4>
+          <p>Perfect intimate setting for couples.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">👨‍👩‍👧</div>
+          <h4>Family Friendly</h4>
+          <p>Welcoming space for families of all sizes.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-divider"></div>
+
+<!-- MENU -->
+<section id="menu">
+  <div class="menu-inner">
+    <div class="menu-header reveal">
+      <div class="section-label">Our Menu</div>
+      <h2 class="section-title">Crafted with <em>Passion</em></h2>
+    </div>
+
+    <div class="menu-tabs reveal" id="menuTabs">
+      <button class="tab-btn active" data-cat="all">All Items</button>
+      <button class="tab-btn" data-cat="pizza">🍕 Pizza</button>
+      <button class="tab-btn" data-cat="main">🍛 Main Course</button>
+      <button class="tab-btn" data-cat="burger">🍔 Burgers & Sandwiches</button>
+      <button class="tab-btn" data-cat="chinese">🥡 Chinese</button>
+      <button class="tab-btn" data-cat="noodles">🍜 Noodles & Rice</button>
+      <button class="tab-btn" data-cat="shakes">🥤 Shakes & Smoothies</button>
+      <button class="tab-btn" data-cat="mocktail">🍹 Mocktails</button>
+      <button class="tab-btn" data-cat="breads">🫓 Breads</button>
+      <button class="tab-btn" data-cat="soup">🥗 Soups & Salads</button>
+      <button class="tab-btn" data-cat="rolls">🌯 Rolls, Pasta & Ice Cream</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid">
+      <!-- PIZZA -->
+      <div class="menu-card visible" data-cat="pizza">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=600&q=80" alt="Margherita Pizza" loading="lazy" />
+          <span class="card-tag">Pizza</span>
+        </div>
+        <div class="card-body">
+          <h3>Classic Margherita</h3>
+          <p>Fresh tomato sauce, mozzarella, basil on thin crust</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>199</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Classic%20Margherita" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card visible" data-cat="pizza">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&q=80" alt="Paneer Pizza" loading="lazy" />
+          <span class="card-tag">Pizza</span>
+        </div>
+        <div class="card-body">
+          <h3>Paneer Tikka Pizza</h3>
+          <p>Tandoori paneer, capsicum, onion, smoky tikka sauce</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>249</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Paneer%20Tikka%20Pizza" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card visible" data-cat="pizza">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600&q=80" alt="Farmhouse Pizza" loading="lazy" />
+          <span class="card-tag">Pizza</span>
+        </div>
+        <div class="card-body">
+          <h3>Farmhouse Special</h3>
+          <p>Loaded veggies, cheese burst, herbed crust</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>279</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Farmhouse%20Special" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- MAIN COURSE -->
+      <div class="menu-card visible" data-cat="main">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600&q=80" alt="Dal Makhani" loading="lazy" />
+          <span class="card-tag">Main Course</span>
+        </div>
+        <div class="card-body">
+          <h3>Dal Makhani</h3>
+          <p>Slow-cooked black lentils in rich buttery tomato gravy</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>179</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Dal%20Makhani" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card visible" data-cat="main">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600&q=80" alt="Paneer Butter Masala" loading="lazy" />
+          <span class="card-tag">Main Course</span>
+        </div>
+        <div class="card-body">
+          <h3>Paneer Butter Masala</h3>
+          <p>Cottage cheese in velvety tomato-cashew sauce</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>199</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Paneer%20Butter%20Masala" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card visible" data-cat="main">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600&q=80" alt="Kadai Paneer" loading="lazy" />
+          <span class="card-tag">Main Course</span>
+        </div>
+        <div class="card-body">
+          <h3>Kadai Paneer</h3>
+          <p>Spiced kadai gravy with bell peppers & fresh paneer</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>209</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Kadai%20Paneer" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- BURGERS -->
+      <div class="menu-card visible" data-cat="burger">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80" alt="Classic Burger" loading="lazy" />
+          <span class="card-tag">Burger</span>
+        </div>
+        <div class="card-body">
+          <h3>Classic Veg Burger</h3>
+          <p>Crispy veggie patty, lettuce, tomato, special sauce</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>99</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Classic%20Veg%20Burger" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card visible" data-cat="burger">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433a?w=600&q=80" alt="Loaded Burger" loading="lazy" />
+          <span class="card-tag">Burger</span>
+        </div>
+        <div class="card-body">
+          <h3>Loaded Double Burger</h3>
+          <p>Double patty, cheese, jalapeños, coleslaw, sriracha</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>149</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Loaded%20Double%20Burger" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card visible" data-cat="burger">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1481070414801-51fd732d7184?w=600&q=80" alt="Club Sandwich" loading="lazy" />
+          <span class="card-tag">Sandwich</span>
+        </div>
+        <div class="card-body">
+          <h3>Grilled Club Sandwich</h3>
+          <p>Triple-decker with cheese, veggies & hung curd spread</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>129</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Grilled%20Club%20Sandwich" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CHINESE -->
+      <div class="menu-card visible" data-cat="chinese">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1569562291606-ed60b81af8a7?w=600&q=80" alt="Manchurian" loading="lazy" />
+          <span class="card-tag">Chinese</span>
+        </div>
+        <div class="card-body">
+          <h3>Veg Manchurian</h3>
+          <p>Crispy veggie balls in dark soy garlic sauce</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>159</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Veg%20Manchurian" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card visible" data-cat="chinese">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600&q=80" alt="Spring Rolls" loading="lazy" />
+          <span class="card-tag">Chinese</span>
+        </div>
+        <div class="card-body">
+          <h3>Crispy Spring Rolls</h3>
+          <p>Golden fried rolls with spicy veggie filling</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>119</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Crispy%20Spring%20Rolls" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- NOODLES & RICE -->
+      <div class="menu-card visible" data-cat="noodles">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600&q=80" alt="Hakka Noodles" loading="lazy" />
+          <span class="card-tag">Noodles</span>
+        </div>
+        <div class="card-body">
+          <h3>Veg Hakka Noodles</h3>
+          <p>Wok-tossed noodles with crunchy vegetables</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>149</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Veg%20Hakka%20Noodles" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card visible" data-cat="noodles">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600&q=80" alt="Fried Rice" loading="lazy" />
+          <span class="card-tag">Rice</span>
+        </div>
+        <div class="card-body">
+          <h3>Veg Fried Rice</h3>
+          <p>Smoky wok fried rice with fresh garden veggies</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>139</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Veg%20Fried%20Rice" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SHAKES -->
+      <div class="menu-card visible" data-cat="shakes">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=600&q=80" alt="Oreo Shake" loading="lazy" />
+          <span class="card-tag">Shake</span>
+        </div>
+        <div class="card-body">
+          <h3>Oreo Dream Shake</h3>
+          <p>Thick oreo milkshake topped with whipped cream</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>129</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Oreo%20Dream%20Shake" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card visible" data-cat="shakes">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=600&q=80" alt="Mango Smoothie" loading="lazy" />
+          <span class="card-tag">Smoothie</span>
+        </div>
+        <div class="card-body">
+          <h3>Mango Tango Smoothie</h3>
+          <p>Alphonso mango blended with yogurt & honey</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>119</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Mango%20Tango%20Smoothie" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- MOCKTAILS -->
+      <div class="menu-card visible" data-cat="mocktail">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1560508179-b2c9a3f8e92b?w=600&q=80" alt="Blue Lagoon" loading="lazy" />
+          <span class="card-tag">Mocktail</span>
+        </div>
+        <div class="card-body">
+          <h3>Blue Lagoon</h3>
+          <p>Blue curacao syrup, lemon, soda & a twist of mint</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>109</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Blue%20Lagoon" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card visible" data-cat="mocktail">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?w=600&q=80" alt="Virgin Mojito" loading="lazy" />
+          <span class="card-tag">Mocktail</span>
+        </div>
+        <div class="card-body">
+          <h3>Virgin Mojito</h3>
+          <p>Fresh lime, mint, sugar & sparkling soda on ice</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>99</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Virgin%20Mojito" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- BREADS -->
+      <div class="menu-card visible" data-cat="breads">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&q=80" alt="Garlic Bread" loading="lazy" />
+          <span class="card-tag">Bread</span>
+        </div>
+        <div class="card-body">
+          <h3>Cheesy Garlic Bread</h3>
+          <p>Toasted baguette with herb butter & melted cheese</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>99</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Cheesy%20Garlic%20Bread" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card visible" data-cat="breads">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1548365328-8c6db3220e4d?w=600&q=80" alt="Butter Naan" loading="lazy" />
+          <span class="card-tag">Bread</span>
+        </div>
+        <div class="card-body">
+          <h3>Butter Naan</h3>
+          <p>Soft oven-baked naan glazed with pure desi butter</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>49</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Butter%20Naan" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SOUP & SALAD -->
+      <div class="menu-card visible" data-cat="soup">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=600&q=80" alt="Tomato Soup" loading="lazy" />
+          <span class="card-tag">Soup</span>
+        </div>
+        <div class="card-body">
+          <h3>Cream of Tomato Soup</h3>
+          <p>Velvety roasted tomato soup with a cream swirl</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>89</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Cream%20of%20Tomato%20Soup" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card visible" data-cat="soup">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80" alt="Garden Salad" loading="lazy" />
+          <span class="card-tag">Salad</span>
+        </div>
+        <div class="card-body">
+          <h3>Fresh Garden Salad</h3>
+          <p>Seasonal greens, cherry tomatoes, cucumber, lemon dressing</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>109</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Fresh%20Garden%20Salad" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ROLLS, PASTA, ICE CREAM -->
+      <div class="menu-card visible" data-cat="rolls">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1600628421055-4d30de868b8f?w=600&q=80" alt="Paneer Roll" loading="lazy" />
+          <span class="card-tag">Roll</span>
+        </div>
+        <div class="card-body">
+          <h3>Paneer Tikka Roll</h3>
+          <p>Spiced paneer wrapped in a soft rumali roti</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>129</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Paneer%20Tikka%20Roll" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card visible" data-cat="rolls">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb?w=600&q=80" alt="Pasta" loading="lazy" />
+          <span class="card-tag">Pasta</span>
+        </div>
+        <div class="card-body">
+          <h3>Penne Arrabbiata</h3>
+          <p>Penne tossed in spicy tomato-garlic sauce with herbs</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>169</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Penne%20Arrabbiata" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card visible" data-cat="rolls">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600&q=80" alt="Ice Cream" loading="lazy" />
+          <span class="card-tag">Dessert</span>
+        </div>
+        <div class="card-body">
+          <h3>Belgian Choco Sundae</h3>
+          <p>Three-scoop ice cream with hot chocolate fudge sauce</p>
+          <div class="card-footer">
+            <span class="price"><sup>₹</sup>139</span>
+            <a href="https://wa.me/919368962684?text=I%20want%20to%20order%20Belgian%20Choco%20Sundae" target="_blank" class="order-btn">Order</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-divider"></div>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="gallery-header reveal">
+    <div class="section-label">Our Gallery</div>
+    <h2 class="section-title">Moments of <em>Delight</em></h2>
+  </div>
+  <div class="gallery-grid">
+    <div class="g-item reveal">
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900&q=80" alt="Restaurant ambiance" loading="lazy" />
+      <div class="g-overlay"><p>Fine Dining Ambiance</p></div>
+    </div>
+    <div class="g-item reveal">
+      <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80" alt="Food plating" loading="lazy" />
+      <div class="g-overlay"><p>Exquisite Plating</p></div>
+    </div>
+    <div class="g-item reveal">
+      <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=600&q=80" alt="Fresh food" loading="lazy" />
+      <div class="g-overlay"><p>Fresh Every Day</p></div>
+    </div>
+    <div class="g-item reveal">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Elegant table" loading="lazy" />
+      <div class="g-overlay"><p>Elegant Table Setting</p></div>
+    </div>
+    <div class="g-item reveal">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900&q=80" alt="Signature dishes" loading="lazy" />
+      <div class="g-overlay"><p>Signature Dishes</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-divider"></div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-grid">
+    <div class="contact-info">
+      <div class="section-label reveal">Contact Us</div>
+      <h2 class="section-title reveal">Visit Us &<br><em>Dine with Us</em></h2>
+      <p class="reveal">Reserve your table or order from the comfort of your home. We're just a call or message away.</p>
+
+      <div class="contact-item reveal">
+        <div class="contact-icon">📍</div>
+        <div>
+          <h4>Address</h4>
+          <p>NH-58, A2Z Colony, Modipuram,<br>Meerut – 250110, Uttar Pradesh</p>
+        </div>
+      </div>
+      <div class="contact-item reveal">
+        <div class="contact-icon">📞</div>
+        <div>
+          <h4>Phone & WhatsApp</h4>
+          <a href="tel:+919368962684">+91 93689 62684</a>
+        </div>
+      </div>
+      <div class="contact-item reveal">
+        <div class="contact-icon">🕐</div>
+        <div>
+          <h4>Hours</h4>
+          <p>Daily: 11:00 AM – 11:00 PM</p>
+        </div>
+      </div>
+
+      <a href="https://wa.me/919368962684?text=Hello%20Vihan's%20Fine%20Dine%2C%20I'd%20like%20to%20reserve%20a%20table." target="_blank" class="btn-whatsapp reveal">
+        <svg width="22" height="22" viewBox="0 0 32 32" fill="white"><path d="M16 1C7.715 1 1 7.715 1 16c0 2.695.7 5.225 1.925 7.42L1 31l7.8-2.045A14.94 14.94 0 0016 31c8.285 0 15-6.715 15-15S24.285 1 16 1zm6.77 19.155c-.37-.185-2.185-1.08-2.525-1.2-.34-.125-.585-.185-.83.185-.245.37-.955 1.2-1.17 1.445-.215.245-.43.275-.8.09-.37-.185-1.565-.575-2.98-1.84-1.1-.98-1.845-2.19-2.06-2.56-.215-.37-.023-.57.16-.755.165-.165.37-.43.555-.645.185-.215.245-.37.37-.615.125-.245.062-.46-.03-.645-.09-.185-.83-2-1.14-2.74-.3-.72-.605-.62-.83-.63l-.705-.012a1.36 1.36 0 00-.985.46c-.34.37-1.29 1.26-1.29 3.07s1.32 3.56 1.505 3.805c.185.245 2.6 3.97 6.3 5.565.88.38 1.565.605 2.1.775.88.28 1.68.24 2.315.145.705-.105 2.185-.895 2.495-1.76.31-.865.31-1.61.215-1.76-.09-.155-.34-.245-.71-.43z"/></svg>
+        Reserve a Table on WhatsApp
+      </a>
+    </div>
+
+    <div class="map-wrap reveal-right">
+      <iframe
+        src="https://maps.google.com/maps?q=NH-58,+A2Z+Colony,+Modipuram,+Meerut,+250110&output=embed"
+        allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="Vihan's Fine Dine Location">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo">Vihan's <span>Fine Dine Restaurant</span></div>
+      <p>Luxury dining at budget prices. Every plate crafted with love, every visit a memory worth keeping.</p>
+      <div class="social-links">
+        <a class="social-link" href="#" aria-label="Instagram">📸</a>
+        <a class="social-link" href="#" aria-label="Facebook">📘</a>
+        <a class="social-link" href="https://wa.me/919368962684" target="_blank" aria-label="WhatsApp">💬</a>
+        <a class="social-link" href="tel:+919368962684" aria-label="Call">📞</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#menu">Our Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="tel:+919368962684">+91 93689 62684</a></li>
+        <li><a href="https://wa.me/919368962684" target="_blank">WhatsApp Order</a></li>
+        <li><a href="#">NH-58, A2Z Colony</a></li>
+        <li><a href="#">Modipuram, Meerut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 <span>Vihan's Fine Dine Restaurant</span>. All Rights Reserved.</p>
+    <p>Crafted with <span>♥</span> in Meerut</p>
+  </div>
+</footer>
+</body>
+</html>
